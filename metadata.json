@@ -1,0 +1,8 @@
+{
+  "name": "Precision Cabinetry Estimator",
+  "description": "High-end cabinetry engineering assistant. Converts sketches and requirements into manufacturing-ready JSON specs using Gemini Vision, Reasoning, and Veo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
